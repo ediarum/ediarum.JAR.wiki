@@ -6,7 +6,7 @@ ediarum is a package of three different combinable software solutions and techno
 
 The central software component is Oxygen XML Author. TELOTA developed for each project an "Oxygen XML framework" (also known as "documenttype association"). Oxygen XML offers out-of-the-box various Java operations that enable users to mark up an XML document by simply clicking a button. With ediarum.jar we have extended these operations by adding a few more - especially operations for working with a central index xml file in an database.
 
-See Wiki for a [documentation of all Java operations](https://github.com/ediarum/ediarum.JAR/wiki/Documentation-ediarum.jar-(english\)) - also available in [german](https://github.com/ediarum/ediarum.JAR/wiki/Dokumentation-ediarum.jar-(deutsch\)) 
+See Wiki for a [documentation of all Java operations](https://github.com/ediarum/ediarum.JAR/wiki/Documentation-ediarum.jar-(english)) - also available in [german](https://github.com/ediarum/ediarum.JAR/wiki/Dokumentation-ediarum.jar-(deutsch)) 
 
 ### Licence
 
