@@ -21,6 +21,7 @@ This page documents the Java operations which are offered by the Java archive "e
   * [Open Date Config Operation](#open-date-config-operation)
 - [Deprecated Operations](#deprecated-operations)
   * [Multiple Actions Operation](#multiple-actions-operation)
+- [Credits](#credits)
 
 ## Installation
 
